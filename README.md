@@ -1,81 +1,116 @@
-# kikitan - wasdwasd edition
+<h1 align="center">kikitan - wasdwasd edition</h1>
 
-**Practice languages while you play VRChat.** Read what you said, follow a friend's reply, then replay a phrase at your own pace. Only you see your learning panels in VRChat. You decide what goes into the VRChat chatbox.
+<p align="center">
+  <strong>Learn languages in VRChat and practice Japanese while watching videos.</strong><br>
+  Follow both sides of a conversation, hear a phrase again, or turn subtitles into word hints.
+</p>
 
-[**Download for Windows x64**](https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest) · [Keyboard controls](#keyboard-controls) · [New in v2.3.0](#new-in-v230) · [Credits and licenses](#credits-and-licenses)
+<p align="center">
+  <a href="https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest/download/kikitan-wasdwasd-edition-Setup.exe"><strong>Download for Windows x64</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest">Release notes</a>
+  &nbsp; · &nbsp; <a href="#get-started">Setup</a>
+  &nbsp; · &nbsp; <a href="#keyboard-controls">Shortcuts</a>
+  &nbsp; · &nbsp; <a href="#credits-and-licenses">Credits</a>
+</p>
 
-This unofficial community edition builds on [Kikitan Translator by YusufOzmen01](https://github.com/YusufOzmen01/kikitan-translator). It is independent of the original developer and VRChat.
+![Japanese listening mode showing tomodachi, umi, mita and aoi over a moonlit landscape, with the six spoken words in order below](docs/japanese-listening.png)
 
-## What this edition adds
+**Try reading the scene.** *Tomodachi* means “friend”, *aoi* means “blue”, *umi* means “sea” and *mita* means “saw”. Can you put the sentence together?
 
-The original [Kikitan Translator v2.0.2](https://github.com/YusufOzmen01/kikitan-translator/releases/tag/v2.0.2) provides the speech recognition, translation and VRChat integration. This edition adds tools for learning from those conversations.
+<details>
+<summary>Show the English meaning</summary>
 
-| Feature | How it helps |
+**友達と青い海を見た。** — I saw the blue sea with a friend.
+
+Here, **と** (*to*) means “with” and **を** (*o*) marks what the speaker saw.
+
+</details>
+
+*The v2.3.0 screenshots use sample dialogue. The F3 overlay is shown over an original illustration. Japanese word hints use [JMdict](#credits-and-licenses).*
+
+## Follow both sides of a conversation
+
+| Your side panel · paused | Your friend's bottom panel · live |
 | --- | --- |
-| Independent caption cards | Check your own speech on the side and follow other speakers at the bottom. Pause either panel while the other stays live. Adjust their size and opacity separately. |
-| Live drafts and history | Follow an early translation while someone speaks. Finished sentences become shorter cards you can browse and save as favorites. |
-| Pronunciation guides | Read Mandarin Pinyin with tone marks, Japanese hiragana with optional rōmaji, or Korean Hangul and Russian Cyrillic alongside Latin readings. |
-| Matching word colors | See related words in the same color across both languages and their readings. Customize the colors or turn them off. Local matching works without a key. |
-| Read aloud and practice | Listen to a paused side card with **F1**. Open **F2** to revisit saved clips and their meanings for the selected language. Existing clips play before a new voice request. |
-| Chatbox controls | Keep readings private while sharing the translation in its usual script. Split long messages, pause sharing when muted in VRChat, or turn chatbox output off entirely. |
+| ![Paused side card with I read a book every night, hiragana, romaji, word matches and F1 read aloud](docs/side-card.jpg) | ![Live bottom card with What books do you like, hiragana, romaji and the Shift F save shortcut](docs/bottom-card.jpg) |
+| Press **↑** to hold your sentence and **F1** to hear it. The crossed-out speech bubble means chatbox sharing is off. | Your friend's replies keep coming. Press **Shift + ↑** to pause this panel independently or **Shift + F** to save a finished card. |
 
-**Easy mode** pairs English with Chinese, Japanese, Arabic (Modern Standard Arabic / Fuṣḥā), Korean, Russian, Spanish, Turkish, Brazilian Portuguese, Swedish or German. Choose **Casual**, **Friendly polite** or **Formal** where supported. Automatic translations, readings and word matches can be inaccurate.
+Look for **book** and **books** in blue. The same color follows **ほん** (*hon*) across both cards, even when the word moves. You can customize the colors, use local matching without a key, or switch colors off.
+
+- **Two-way captions.** With English and Japanese selected, a Japanese reply comes with its English meaning. If someone speaks English, the bottom card shows how to say it in Japanese. Live drafts become shorter cards you can browse.
+- **Reading guides.** Follow Mandarin with tone-marked pinyin, Japanese with hiragana and optional rōmaji, or Korean and Russian with Latin readings beside Hangul and Cyrillic. Adjust each panel's size and opacity separately.
+- **Easy mode.** Pair English with Chinese, Japanese, Arabic (Modern Standard Arabic / Fuṣḥā), Korean, Russian, Spanish, Turkish, Brazilian Portuguese, Swedish or German. Choose **Casual**, **Friendly polite** or **Formal** where supported.
 
 ## Get started
 
-1. Open [Releases](https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest) and download **kikitan-wasdwasd-edition-Setup.exe** under **Assets**. GitHub lists the SHA-256 digest beside the installer.
-2. Close any running copy, run Setup and choose your folder. To update an existing copy, select its installation folder. Install [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) if needed.
-3. Choose your microphone and languages, then select a provider in **Settings → Services**. If you use Gemini, add your own [Google AI Studio key](https://aistudio.google.com/app/api-keys). Enable **Desktop Capture** for the bottom panel, then press **Start**.
-4. To share translations, enable OSC in VRChat and use the speech bubble beside History. **Red** means off, **green** means on and **amber** means sharing is paused by the mute setting. Pausing a caption alone leaves chatbox sharing unchanged.
+<img align="right" width="43%" alt="English to Japanese translation with Desktop Capture enabled and the VRChat chatbox switched off" src="docs/translator.png">
+
+1. Download **kikitan-wasdwasd-edition-Setup.exe** from [Releases](https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest). GitHub lists its SHA-256 digest under **Assets**.
+2. Close Kikitan and choose an installation folder. To update, select the existing folder. Install [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) if needed.
+3. Pick your microphone and languages. Choose a provider under **Settings → Services**. Gemini users can [get a key in Google AI Studio](https://aistudio.google.com/app/api-keys).
+4. Enable **Desktop Capture** for the bottom panel. Press **Start** to translate.
+
+<br clear="right">
+
+**You decide what goes into VRChat.** Your learning panels are local. To share translations, enable OSC in VRChat and use the speech bubble beside History. Red means off, green means on and amber means sharing is paused while muted. Pausing a card alone leaves chatbox sharing unchanged. You can send the usual written script, split long messages or keep the chatbox off.
 
 To uninstall, close the app and run `Uninstall.cmd` in the installation folder. It keeps your personal data.
+
+## Listen again with F1 and F2
+
+<img align="right" width="48%" alt="F2 Chinese practice card with the English meaning, pinyin, MOSS local voice label and replay controls" src="docs/practice.jpg">
+
+Pause your side panel and press **F1**. Kikitan checks for an existing clip first. In **F2**, browse saved clips for your selected language, read the meaning and replay the line as often as you like.
+
+**F2 practice cards** have saved audio. **Shift + F favorites** save finished bottom captions separately.
+
+<br clear="right">
+
+| Local speech · Voice & F2 | Japanese listening · Anime · F3 |
+| --- | --- |
+| ![Voice settings with local-first playback, MOSS installation and optional GPU acceleration](docs/voice-settings.png) | ![Anime settings with independent noun, verb, adjective and context panels, word limits and duration](docs/word-panels.png) |
+| **Settings → Voice & F2** lets you install MOSS, choose a voice and open your saved clips. | **Settings → Anime · F3** lets you choose which words appear, how many you see and how long they stay. |
+
+**Local speech with MOSS-TTS-Nano.** The optional pack downloads about 780 MB and needs around 1.3 GB of space. **Automatic** tries MOSS first for supported languages after checking for a saved clip. Local speech uses no Gemini tokens. New MOSS clips save to F2. If MOSS is unavailable, Automatic can use a configured Gemini key or an installed Windows voice.
+
+CPU is the default. **Prefer GPU for MOSS** enables DirectML acceleration, which may affect game performance.
+
+## Learn Japanese with F3
+
+Enable **Desktop Capture**, focus your player, browser or VRChat and press **F3**. In video mode, point at the subtitles and press **Shift + F3** to cover them. Start with all hints visible and hide a category as you get more comfortable.
+
+- **Word panels** lets you assign one to six words to each floating row and the subtitle box. Try nouns, verbs, adjectives and extra context. Words stay in place for one to five seconds. **Inside first** starts near the middle.
+- **Position & size** lets you move and resize panels or individual word boxes. Choose **Subtitle** to set background opacity from 0% to 100% while keeping text visible.
+- **Listening** lets you choose Japanese or rōmaji, toggle kana and the spoken line, and adjust subtitle timing separately from the floating hints.
+
+F3 keeps up to 300 cards in memory and clears them when you leave the mode. **F2** and **F3** switch directly between modes. Both pause regular translation and chatbox output. Exit the active mode to restore the previous running or stopped state.
 
 ## Keyboard controls
 
 | Keys | Action |
 | --- | --- |
-| **↑ / ↓** | Pause or resume the side panel. |
+| **↑ / ↓** | Pause or resume your side panel. |
 | **← / →** | Browse older or newer side cards. |
-| **Shift + arrows** | Use the same controls on the bottom panel. |
+| **Shift + arrows** | Use those same controls for the bottom panel or F3 hints. |
 | **Shift + F** | Save a finished bottom card as a favorite. |
-| **F1** | Read the paused side card aloud. If a Windows voice takes over, press **F1** again within three seconds to save it. Arrow keys cancel the save. |
-| **F2** | Pause live translation and open practice. Browse with **← / →**, replay with **F1**, or use **Delete** and confirm to remove a card and its clip. Press **F2** again to exit. |
-| **F3** | Start Japanese listening in the focused player, browser or VRChat. Press again to exit. |
+| **F1** | Read the paused side card aloud or replay an F2 clip. If a Windows voice takes over, press **F1** again within three seconds to save it. Arrow keys cancel the save. |
+| **F2** | Open or close practice. Browse with **← / →**. Press **Delete** and confirm to remove a card and its clip. |
+| **F3** | Enter or leave Japanese listening mode. |
 | **Shift + F3** | Center the video subtitle box at your pointer. |
-
-## New in v2.3.0
-
-### F3 · Japanese listening mode
-
-Watch a video in your own player or listen in VRChat. Follow the spoken Japanese in order, with short meanings for individual words. For example, **ぜんぶ** means “all” and **たべた** means “ate”. Try putting the meaning together yourself.
-
-- Enable **Desktop Capture**, focus your player, browser or VRChat and press **F3**. In video mode, point at the subtitles and press **Shift + F3** to position the cover.
-- Open **Settings → Anime · F3 → Word panels**. Set a focus and a limit of one to six words for each of the three floating rows and the subtitle box. Try nouns, verbs, adjectives and extra context. Words stay in place for one to five seconds. **Inside first** starts near the middle of the screen.
-- In **Position & size**, move and resize panels or individual word boxes. Choose **Subtitle** to change the background opacity from 0% to 100% while keeping the text visible.
-- In **Listening**, choose Japanese or rōmaji, toggle kana and the spoken line, and adjust subtitle refresh timing separately from the floating hints.
-- Use **Shift + ↑** to freeze a card, **Shift + ← / →** to browse and **Shift + ↓** to resume. F3 keeps up to 300 cards in memory and clears them on exit. F2 and F3 switch directly between modes. Both pause regular translation and chatbox output. Exit the active mode to restore the previous running or stopped state.
-
-### Two-way VRChat captions
-
-With English on the left and Japanese on the right, a Japanese reply comes with its English meaning. If someone speaks English, the bottom card shows how to say it in Japanese. The same layout follows your selected study language.
-
-### Local speech with MOSS-TTS-Nano
-
-Install the optional **OpenMOSS** voice pack under **Settings → Voice & F2** (about 780 MB to download, allow 1.3 GB of space). After checking for a saved clip, **Automatic** tries MOSS first for supported languages. Local voice synthesis uses no Gemini tokens. New clips are saved for F2 practice.
-
-CPU is the default. **Prefer GPU for MOSS** enables DirectML acceleration, which may affect game performance. If MOSS is unavailable, Automatic can use a configured Gemini key or an installed Windows voice.
 
 ## Privacy and sharing
 
-- Desktop capture, VRChat chatbox output and additional OSC output start off. Recognition, translation and cloud voices may send audio or text to your provider and use its quota. F3 uses the selected app's audio. Other browser tabs can share that audio, so mute unrelated tabs.
-- Session logs clear on normal exit and at the next start. Keys, settings, favorites and saved clips stay in your local `Data` folder. **Share the original installer only.** Keep your used installation and personal files private.
+Desktop capture, VRChat chatbox sharing and extra OSC output start off. Recognition, translation and cloud voices may send audio or text to your provider and use its quota. F3 uses the selected app's audio. Browser tabs can share that audio, so mute unrelated tabs. Translations, readings and word matches can be inaccurate.
+
+Session logs clear on normal exit and at the next start. Keys, settings, favorites and saved clips stay in your local `Data` folder. **Share the original installer only.** Keep your used installation and personal files private.
 
 ## Credits and licenses
 
-- **Original Kikitan Translator** by [YusufOzmen01](https://github.com/YusufOzmen01/kikitan-translator). Original software © 2024 SergioMarquina, distributed under the [MIT license](LICENSE.md).
-- **wasdwasd edition** by [Kuzu11s](https://github.com/Kuzu11s), with [OpenAI Codex](https://github.com/codex) as AI development co-author.
-- **MOSS-TTS-Nano** by the [OpenMOSS team](https://github.com/OpenMOSS/MOSS-TTS-Nano). Their [MOSS-TTS-Nano-100M-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX) model and [MOSS-Audio-Tokenizer-Nano-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX) power the optional voice pack under the [Apache License 2.0](https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE).
-- **Japanese word hints** use [JMdict](https://www.edrdg.org/edrdg/licence.html), © Electronic Dictionary Research and Development Group. The English word list was adapted via [jmdict-simplified](https://github.com/scriptin/jmdict-simplified), filtered and grouped by grammatical role. The adapted list is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Local word matching** uses a quantized version of [cstr/awesome-align-onnx](https://huggingface.co/cstr/awesome-align-onnx) and Chinese word frequencies from [Jieba](https://github.com/fxsjy/jieba).
+This unofficial community edition builds on [Kikitan Translator v2.0.2 by YusufOzmen01](https://github.com/YusufOzmen01/kikitan-translator). The original project provides speech recognition, translation and VRChat integration. This edition adds learning panels, pronunciation guides, matching word colors, saved practice clips and Japanese listening mode. It is independent of the original developer and VRChat.
 
-This repository distributes an unsigned community build. Third-party components retain their own licenses. See the included notices, WordAlignment, IpaDic and runtime files for details and NMeCab sources. No endorsement is implied.
+- **Software** · [MIT license](LICENSE.md). Original Kikitan software © 2024 SergioMarquina. The wasdwasd edition is by [Kuzu11s](https://github.com/Kuzu11s), with [OpenAI Codex](https://github.com/codex) as AI development co-author.
+- **Japanese word hints** · [JMdict](https://www.edrdg.org/wiki/JMdict-EDICT_Dictionary_Project.html), © Electronic Dictionary Research and Development Group ([EDRDG](https://www.edrdg.org/edrdg/licence.html)). We adapted the Japanese and English data via [jmdict-simplified](https://github.com/scriptin/jmdict-simplified), filtering readings, shortening glosses and grouping entries by grammatical role. The embedded word list stays under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [dictionary credits and updates](docs/JMdict.md#dictionary-credits-and-updates) and the installer’s `Notices/Japanese` folder.
+- **Optional speech pack** · [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) by OpenMOSS, including [MOSS-TTS-Nano-100M-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX) and [MOSS-Audio-Tokenizer-Nano-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX), under the [Apache License 2.0](https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE).
+- **Local word matching** · A quantized version of [cstr/awesome-align-onnx](https://huggingface.co/cstr/awesome-align-onnx) and Chinese word frequencies from [Jieba](https://github.com/fxsjy/jieba).
+
+This repository distributes an unsigned Windows build. The MIT license covers the application code. Bundled data, models and third-party components keep their own licenses. See the included notices, WordAlignment, IpaDic and runtime files for details and NMeCab sources. No endorsement is implied.
