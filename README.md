@@ -2,7 +2,7 @@
 
 **Practice languages while you play VRChat.** Read what you said, follow a friend's reply, then replay a phrase at your own pace. Only you see your learning panels in VRChat. You decide what goes into the VRChat chatbox.
 
-[**Download for Windows x64**](https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest) · [Keyboard controls](#keyboard-controls) · [Next release preview](#next-release-preview) · [Credits and licenses](#credits-and-licenses)
+[**Download for Windows x64**](https://github.com/Kuzu11s/modified-kikitan-translator-wasdwasd/releases/latest) · [Keyboard controls](#keyboard-controls) · [New in v2.3.0](#new-in-v230) · [Credits and licenses](#credits-and-licenses)
 
 This unofficial community edition builds on [Kikitan Translator by YusufOzmen01](https://github.com/YusufOzmen01/kikitan-translator). It is independent of the original developer and VRChat.
 
@@ -40,18 +40,20 @@ To uninstall, close the app and run `Uninstall.cmd` in the installation folder. 
 | **Shift + F** | Save a finished bottom card as a favorite. |
 | **F1** | Read the paused side card aloud. If a Windows voice takes over, press **F1** again within three seconds to save it. Arrow keys cancel the save. |
 | **F2** | Pause live translation and open practice. Browse with **← / →**, replay with **F1**, or use **Delete** and confirm to remove a card and its clip. Press **F2** again to exit. |
+| **F3** | Start Japanese listening in the focused player, browser or VRChat. Press again to exit. |
+| **Shift + F3** | Center the video subtitle box at your pointer. |
 
-## Next release preview
-
-> These additions are planned for the next installer. The current download does not include them yet.
+## New in v2.3.0
 
 ### F3 · Japanese listening mode
 
-Watch a video in your own player or listen in VRChat. F3 gives you a few word hints and leaves the sentence for you to work out. For example, you might see **いっしょに** (together), **写真** (photo) and **撮る** (take a photo).
+Watch a video in your own player or listen in VRChat. Follow the spoken Japanese in order, with short meanings for individual words. For example, **ぜんぶ** means “all” and **たべた** means “ate”. Try putting the meaning together yourself.
 
 - Enable **Desktop Capture**, focus your player, browser or VRChat and press **F3**. In video mode, point at the subtitles and press **Shift + F3** to position the cover.
-- Under **Settings → Anime · F3**, choose Japanese or rōmaji on top and toggle kana separately. Show one to six hints and gradually hide nouns, verbs, adjectives or grammar as your listening improves.
-- Use **Shift + ↑** to freeze hints and **Shift + ↓** to resume. **F2** and **F3** switch directly between modes. F3 pauses regular microphone translation and chatbox output. Exit with **F3** to restore the previous running or stopped state.
+- Open **Settings → Anime · F3 → Word panels**. Set a focus and a limit of one to six words for each of the three floating rows and the subtitle box. Try nouns, verbs, adjectives and extra context. Words stay in place for one to five seconds. **Inside first** starts near the middle of the screen.
+- In **Position & size**, move and resize panels or individual word boxes. Choose **Subtitle** to change the background opacity from 0% to 100% while keeping the text visible.
+- In **Listening**, choose Japanese or rōmaji, toggle kana and the spoken line, and adjust subtitle refresh timing separately from the floating hints.
+- Use **Shift + ↑** to freeze a card, **Shift + ← / →** to browse and **Shift + ↓** to resume. F3 keeps up to 300 cards in memory and clears them on exit. F2 and F3 switch directly between modes. Both pause regular translation and chatbox output. Exit the active mode to restore the previous running or stopped state.
 
 ### Two-way VRChat captions
 
@@ -72,8 +74,8 @@ CPU is the default. **Prefer GPU for MOSS** enables DirectML acceleration, which
 
 - **Original Kikitan Translator** by [YusufOzmen01](https://github.com/YusufOzmen01/kikitan-translator). Original software © 2024 SergioMarquina, distributed under the [MIT license](LICENSE.md).
 - **wasdwasd edition** by [Kuzu11s](https://github.com/Kuzu11s), with [OpenAI Codex](https://github.com/codex) as AI development co-author.
-- **MOSS-TTS-Nano** by the [OpenMOSS team](https://github.com/OpenMOSS/MOSS-TTS-Nano). Their [MOSS-TTS-Nano-100M-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX) model and [MOSS-Audio-Tokenizer-Nano-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX) power the preview’s optional voice pack under the [Apache License 2.0](https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE).
-- **Japanese word hints in the preview** use [JMdict](https://www.edrdg.org/edrdg/licence.html), © Electronic Dictionary Research and Development Group. The English word list was adapted via [jmdict-simplified](https://github.com/scriptin/jmdict-simplified), filtered and grouped by grammatical role. The adapted list is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **MOSS-TTS-Nano** by the [OpenMOSS team](https://github.com/OpenMOSS/MOSS-TTS-Nano). Their [MOSS-TTS-Nano-100M-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX) model and [MOSS-Audio-Tokenizer-Nano-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX) power the optional voice pack under the [Apache License 2.0](https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE).
+- **Japanese word hints** use [JMdict](https://www.edrdg.org/edrdg/licence.html), © Electronic Dictionary Research and Development Group. The English word list was adapted via [jmdict-simplified](https://github.com/scriptin/jmdict-simplified), filtered and grouped by grammatical role. The adapted list is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Local word matching** uses a quantized version of [cstr/awesome-align-onnx](https://huggingface.co/cstr/awesome-align-onnx) and Chinese word frequencies from [Jieba](https://github.com/fxsjy/jieba).
 
 This repository distributes an unsigned community build. Third-party components retain their own licenses. See the included notices, WordAlignment, IpaDic and runtime files for details and NMeCab sources. No endorsement is implied.
