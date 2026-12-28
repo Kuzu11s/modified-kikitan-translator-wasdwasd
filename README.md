@@ -28,6 +28,16 @@ Here, **と** (*to*) means “with” and **を** (*o*) marks what the speaker s
 
 *The v2.3.0 screenshots use sample dialogue. The F3 overlay is shown over an original illustration. Japanese word hints use [JMdict](#credits-and-licenses).*
 
+## New in v2.3.1
+
+**Hide familiar words in F3.** Press **Ctrl+F3**, click a word you know, then press **Ctrl+F3** again to return to the video. Undo with **Ctrl+Shift+F3** while marking. Your list stays on your computer. The optional full sentence stays intact.
+
+**Keep words on screen while the video is paused.** In Settings → Anime · F3, enable **Keep hints on video pause or silence**. Space in the player window and pauses in speech hold hints until speech returns. Use **Shift+↑** for a manual freeze. The overlay also recovers after switching back to the player.
+
+**Practice favorites alongside saved audio.** Press **Shift+F** on a finished bottom card. Open **F2** to review its English meaning, pronunciation and original text. Press **Shift+F1** to create or replay its voice clip.
+
+![F2 favorite with an English meaning, Japanese kana, romaji and the bottom card controls](docs/favorites.jpg)
+
 ## Follow both sides of a conversation
 
 | Your side panel · paused | Your friend's bottom panel · live |
@@ -62,7 +72,7 @@ To uninstall, close the app and run `Uninstall.cmd` in the installation folder. 
 
 Pause your side panel and press **F1**. Kikitan checks for an existing clip first. In **F2**, browse saved clips for your selected language, read the meaning and replay the line as often as you like.
 
-**F2 practice cards** have saved audio. **Shift + F favorites** save finished bottom captions separately.
+**F2** opens both decks. The side deck contains saved clips for your target language. Bottom favorites can include several languages and work before you create any audio. Use **Shift + ↑ / ↓** to filter them.
 
 <br clear="right">
 
@@ -73,7 +83,19 @@ Pause your side panel and press **F1**. Kikitan checks for an existing clip firs
 
 **Local speech with MOSS-TTS-Nano.** The optional pack downloads about 780 MB and needs around 1.3 GB of space. **Automatic** tries MOSS first for supported languages after checking for a saved clip. Local speech uses no Gemini tokens. New MOSS clips save to F2. If MOSS is unavailable, Automatic can use a configured Gemini key or an installed Windows voice.
 
-CPU is the default. **Prefer GPU for MOSS** enables DirectML acceleration, which may affect game performance.
+### Choose local voices by language
+
+In **Settings → Voice & F2**, install the packs you want. Pick a speaker or **Random shuffle** for each language. Select **Use default** to return to your usual provider. MOSS has 18 presets and its own shuffle for other languages.
+
+| Language | Local engine | Speakers | Optional download |
+| --- | --- | --- | ---: |
+| Japanese | Chibi TTS | Mio and Yamato | About 12 MB with the matching Node runtime, otherwise 105 MB |
+| Modern Standard Arabic (Fusha) | Tiny Voca Arabic v2.1 | Eight voices across four styles | 144 MB |
+| Mandarin Chinese | Tiny Voca ZH | Two voices | 205 MB |
+
+**Ctrl + F1** previews a paused side card or F2 side clip without saving it. Preview uses the selected local language pack or MOSS. F1 replays previously saved audio first. Chinese uses a CPU version of PyTorch and can take several seconds to start. Local synthesis needs no API key. Model downloads require internet access. Speech is synthetic and can mispronounce words.
+
+For MOSS, CPU is the default. **Prefer GPU for MOSS** enables DirectML acceleration, which may affect game performance.
 
 ## Learn Japanese with F3
 
@@ -95,12 +117,18 @@ F3 keeps up to 300 cards in memory and clears them when you leave the mode. **F2
 | **Shift + F** | Save a finished bottom card as a favorite. |
 | **F1** | Read the paused side card aloud or replay an F2 clip. If a Windows voice takes over, press **F1** again within three seconds to save it. Arrow keys cancel the save. |
 | **F2** | Open or close practice. Browse with **← / →**. Press **Delete** and confirm to remove a card and its clip. |
+| **Shift + ← / →** in F2 | Browse bottom favorites. Shift + ↑ / ↓ changes the language filter. |
+| **Shift + F1** in F2 | Create or replay a bottom clip. Repeat within three seconds to save a Windows fallback. |
+| **Ctrl + F1** | Preview a local side voice without saving. |
+| **Ctrl + F3** | Start or finish marking known hints with the mouse on desktop. Ctrl + Shift + F3 undoes the last mark. |
 | **F3** | Enter or leave Japanese listening mode. |
 | **Shift + F3** | Center the video subtitle box at your pointer. |
 
 ## Privacy and sharing
 
 Desktop capture, VRChat chatbox sharing and extra OSC output start off. Recognition, translation and cloud voices may send audio or text to your provider and use its quota. F3 uses the selected app's audio. Browser tabs can share that audio, so mute unrelated tabs. Translations, readings and word matches can be inaccurate.
+
+When a bottom favorite lacks English, F2 can send that displayed card to your selected translator. This may use its quota. F3 history is temporary. Only words explicitly marked as known persist in the local vocabulary list.
 
 Session logs clear on normal exit and at the next start. Keys, settings, favorites and saved clips stay in your local `Data` folder. **Share the original installer only.** Keep your used installation and personal files private.
 
@@ -111,6 +139,11 @@ This unofficial community edition builds on [Kikitan Translator v2.0.2 by YusufO
 - **Software** · [MIT license](LICENSE.md). Original Kikitan software © 2024 SergioMarquina. The wasdwasd edition is by [Kuzu11s](https://github.com/Kuzu11s), with [OpenAI Codex](https://github.com/codex) as AI development co-author.
 - **Japanese word hints** · [JMdict](https://www.edrdg.org/wiki/JMdict-EDICT_Dictionary_Project.html), © Electronic Dictionary Research and Development Group ([EDRDG](https://www.edrdg.org/edrdg/licence.html)). We adapted the Japanese and English data via [jmdict-simplified](https://github.com/scriptin/jmdict-simplified), filtering readings, shortening glosses and grouping entries by grammatical role. The embedded word list stays under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [dictionary credits and updates](docs/JMdict.md#dictionary-credits-and-updates) and the installer’s `Notices/Japanese` folder.
 - **Optional speech pack** · [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) by OpenMOSS, including [MOSS-TTS-Nano-100M-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M-ONNX) and [MOSS-Audio-Tokenizer-Nano-ONNX](https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX), under the [Apache License 2.0](https://github.com/OpenMOSS/MOSS-TTS-Nano/blob/main/LICENSE).
+- **Additional local voice packs** · The following three models and Chibi runtime use [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). See the installer’s `Notices/LocalVoices.md` and the downloaded packs for accompanying notices.
+- Japanese — Simulacra, Inc. [chibi-tts](https://github.com/simulacra-inc/chibi-tts), [Chibi TTS weights](https://huggingface.co/simulacra-inc/chibi-tts), [chibi-yomi reading model and dictionary](https://huggingface.co/simulacra-inc/chibi-yomi) and [chibi-runtime](https://github.com/simulacra-inc/chibi-runtime) 0.6.0. Mio and Yamato are synthetic voices. The original implementation builds on tiny-voca by Muhammed Nazeem. Runtime includes its LICENSE. [Node.js](https://nodejs.org/) 24.22.1 and component terms are in NODE-LICENSE.txt.
+- Modern Standard Arabic — oddadmix [tiny-voca-arabic-v2.1](https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1), [Arabic frontend](https://huggingface.co/spaces/oddadmix/tiny-voca-arabic-v2/tree/main), [CATT](https://github.com/abjadai/catt) by Abjad AI for diacritization. See LICENSE and catt_tashkeel/LICENSE.
+- Mandarin Chinese — blue-buff [tiny-voca-zh](https://github.com/blue-buff/tiny-voca-zh). See LICENSE and NOTICE.md. The project used Qwen3-TTS-12Hz-1.7B as a training teacher. The teacher weights are not included.
+- The two Tiny Voca adaptations build on [tiny-voca by Muhammed Nazeem](https://github.com/n4ze3m/tiny-voca). Thank you to the original developers and language contributors.
 - **Local word matching** · A quantized version of [cstr/awesome-align-onnx](https://huggingface.co/cstr/awesome-align-onnx) and Chinese word frequencies from [Jieba](https://github.com/fxsjy/jieba).
 
 This repository distributes an unsigned Windows build. The MIT license covers the application code. Bundled data, models and third-party components keep their own licenses. See the included notices, WordAlignment, IpaDic and runtime files for details and NMeCab sources. No endorsement is implied.
