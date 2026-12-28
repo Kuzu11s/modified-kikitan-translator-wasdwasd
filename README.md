@@ -51,6 +51,14 @@ Look for **book** and **books** in blue. The same color follows **ほん** (*hon
 - **Reading guides.** Follow Mandarin with tone-marked pinyin, Japanese with hiragana and optional rōmaji, or Korean and Russian with Latin readings beside Hangul and Cyrillic. Adjust each panel's size and opacity separately.
 - **Easy mode.** Pair English with Chinese, Japanese, Arabic (Modern Standard Arabic / Fuṣḥā), Korean, Russian, Spanish, Turkish, Brazilian Portuguese, Swedish or German. Choose **Casual**, **Friendly polite** or **Formal** where supported.
 
+## Updating Kikitan
+
+Kikitan checks GitHub Releases at startup for a newer stable version. Click **Update to...** and confirm the download to open Setup.
+
+![Update button above the installed version](docs/updater.png)
+
+*Example using a simulated v2.3.2 update.*
+
 ## Get started
 
 <img align="right" width="43%" alt="English to Japanese translation with Desktop Capture enabled and the VRChat chatbox switched off" src="docs/translator.png">
